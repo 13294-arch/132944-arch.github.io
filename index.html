@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="th">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>skibidi shop</title>
+
+
+        <link rel="stylesheet" href="style.css">
+
+
+        <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    </head> 
+
+
+    <body>
+        <header>
+            <div class="logo">
+                <img src="logo.jps.jpg" alt="Logo" class="logo-img">
+                <span>skibidi shop</span>
+            </div>
+
+            <input
+             type="text"
+             id="search"
+             placeholder="ค้นหาสินค้า..."
+             >
+             <div class="cart-icon">
+             <i class="fa-sharp fa-solid fa-cart-shopping"></i>
+            <span id="cart-count">0</span>
+             </div>
+            </header>
+
+        <section class="hero">
+            <h1>ช็อปง่าย ส่งไว</h1>
+            <p>โปรโมชั่นสุดคุ้มทุกวัน</p>
+        </section>
+
+        <div class="categories">
+           <button onclick="filterProducts('ทั้งหมด')">
+              ทั้งหมด
+           </button>
+
+           <button onclick="filterProducts('Action')">
+              Action
+           </button>
+
+           <button onclick="filterProducts('Shooting')">
+              Shooting
+           </button>
+
+           <button onclick="filterProducts('Adventure')">
+              Adventure
+           </button>
+
+           <button onclick="filterProducts('Flash Sale')">
+              Flash Sale
+           </button>
+        </div>
+        
+
+        <div class="container">
+            <div class="products" id="products"></div>
+            <div class="cart">
+                <h2>ตะกร้าสินค้า</h2>
+                <div id="cart-items"></div>
+                <div class="total">
+                    รวมทั้งหมด :
+                    <span id="total-price">0</span>
+                    บาท
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
+        
